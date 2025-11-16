@@ -1,0 +1,24 @@
+VAR
+    length,words,vowels:INTEGER;
+    c:CHAR;
+BEGIN
+    length=0
+    words=1
+    vowels=0
+    REPEAT
+        read(c)
+        IF (c<>".") THEN
+            length=length+1
+        END_IF
+        IF (c=" ") THEN
+            words=words+1
+        END_IF
+        IF (c="a" or c="o" or c="u" or c="e" or c="i") THEN
+            vowels=vowles+1
+        END_IF
+    UNTIL (c=".")
+    write("length of the sentence :" ,length);
+    write("number of words :" , words);
+    write("number of vowles :" ,vowles);
+
+END
